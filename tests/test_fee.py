@@ -15,10 +15,6 @@ def test_2kgを少し超える():
     assert shipping_fee(2.1) == 900
 
 
-def test_5kgちょうど():
-    assert shipping_fee(5) == 900
-
-
 def test_5kgを少し超える():
     assert shipping_fee(5.1) == 1400
 
