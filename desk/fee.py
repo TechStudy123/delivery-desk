@@ -10,3 +10,8 @@ def shipping_fee(weight):
     if weight <= 5:
         return 900
     return 1400
+
+
+def fee_with_tax(weight):
+    """重さ（kg）から、税込みの送料（円）を返す"""
+    return shipping_fee(weight) * 1.1

@@ -1,6 +1,6 @@
 import pytest
 
-from desk.fee import shipping_fee
+from desk.fee import fee_with_tax, shipping_fee
 
 
 def test_軽い荷物は600円():
@@ -35,3 +35,7 @@ def test_0kgはエラー():
 def test_マイナスの重さはエラー():
     with pytest.raises(ValueError):
         shipping_fee(-1)
+
+
+def test_税込みの送料():
+    assert fee_with_tax(1) == pytest.approx(660)
