@@ -2,7 +2,7 @@
 from datetime import date, timedelta
 
 # 届け先の地域ごとの、受け付けた日から数えた日数
-DAYS = {"近い地域": 1, "離れた地域": 2, "島": 4}
+DAYS = {"近い地域": 1, "離れた地域": 2, "山あいの地域": 3, "島": 4}
 
 
 def delivery_date(accepted: date, area: str) -> date:
